@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .score-excellent {
+    @apply text-green-600 bg-green-50 border-green-200;
+  }
+  .score-good {
+    @apply text-blue-600 bg-blue-50 border-blue-200;
+  }
+  .score-fair {
+    @apply text-yellow-600 bg-yellow-50 border-yellow-200;
+  }
+  .score-poor {
+    @apply text-red-600 bg-red-50 border-red-200;
+  }
+}
+
+.loading-dots {
+  display: inline-flex;
+}
+.loading-dots span {
+  animation: bounce 1.4s infinite ease-in-out both;
+}
+.loading-dots span:nth-child(1) { animation-delay: -0.32s; }
+.loading-dots span:nth-child(2) { animation-delay: -0.16s; }
+
+@keyframes bounce {
+  0%, 80%, 100% { transform: scale(0); }
+  40% { transform: scale(1); }
+}
